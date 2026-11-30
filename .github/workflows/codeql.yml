@@ -12,8 +12,6 @@ on:
     paths:
       - "backend/**"
       - "frontend/**"
-  schedule:
-    - cron: "15 7 * * 1"
 
 jobs:
   analyze:

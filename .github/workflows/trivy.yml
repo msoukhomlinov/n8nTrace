@@ -18,8 +18,6 @@ on:
       - "Dockerfile"
       - "docker-compose*.yml"
       - ".github/workflows/trivy.yml"
-  schedule:
-    - cron: "30 6 * * 1"
 
 jobs:
   security:
